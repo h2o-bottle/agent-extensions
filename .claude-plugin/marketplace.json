@@ -1,0 +1,18 @@
+{
+  "name": "agent-extensions",
+  "description": "Rocne's agent extensions: plugins, skills, and MCP servers.",
+  "owner": {
+    "name": "Rocne Scribner"
+  },
+  "metadata": {
+    "pluginRoot": "./plugins"
+  },
+  "plugins": [
+    {
+      "name": "fable-5-prep",
+      "source": "./fable-5-prep",
+      "category": "Productivity",
+      "tags": ["fable-5", "prompting", "environment"]
+    }
+  ]
+}

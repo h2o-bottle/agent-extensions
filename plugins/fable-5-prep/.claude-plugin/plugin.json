@@ -1,0 +1,11 @@
+{
+  "name": "fable-5-prep",
+  "version": "0.1.0",
+  "description": "Prepare a Claude Code environment and adapt source material for a Claude Fable 5 engagement.",
+  "author": {
+    "name": "Rocne Scribner"
+  },
+  "repository": "https://github.com/rocne/agent-extensions",
+  "license": "MIT",
+  "keywords": ["fable-5", "claude-code", "environment", "prompting"]
+}
