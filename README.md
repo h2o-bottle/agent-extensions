@@ -49,7 +49,7 @@ plugins/
     references/                   # loaded on demand
 ```
 
-A plugin with `SKILL.md` at its root and no `skills/` subdirectory loads as a single-skill plugin, so no `skills` manifest field is needed. The marketplace sets `metadata.pluginRoot` to `./plugins`, which is why each entry's `source` is just `./<name>`.
+A plugin with `SKILL.md` at its root and no `skills/` subdirectory loads as a single-skill plugin, so no `skills` manifest field is needed. Each marketplace entry's `source` is the full path from the marketplace root, `./plugins/<name>`.
 
 Validate before committing:
 
@@ -57,6 +57,8 @@ Validate before committing:
 claude plugin validate .
 claude plugin validate ./plugins/<name>
 ```
+
+Note that `claude plugin validate` checks manifest *shape*, not whether a plugin's `source` path resolves to anything. Confirm the path exists yourself, or the first install fails with `Source path does not exist`.
 
 ## License
 
