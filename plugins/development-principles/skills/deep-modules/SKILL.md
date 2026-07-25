@@ -2,8 +2,7 @@
 name: deep-modules
 description: >-
   Use when designing a module, class, interface, API, or public surface and
-  deciding what to expose versus hide. Favors a narrow interface over substantial
-  hidden complexity; flags interfaces that leak their internals.
+  deciding what to expose versus hide.
 ---
 
 # Deep modules

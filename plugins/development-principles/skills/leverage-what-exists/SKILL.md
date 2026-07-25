@@ -21,6 +21,6 @@ Defer maintenance outward; don't reinvent.
   building it yourself** — but avoid abandoned libraries near end-of-life.
 - **Follow the established conventions** of the language and its ecosystem, even
   the unintuitive ones. The house style is the community's style first.
-- **Rule of Three.** Don't extract a shared abstraction or library until a
-  genuine second (really, third) consumer exists. Premature sharing couples
-  things that only looked alike.
+- **Wait for the third case.** Don't pull code into a shared abstraction or
+  library until a genuine third use appears. Sharing too early couples things
+  that only looked alike.

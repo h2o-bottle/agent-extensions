@@ -1,10 +1,8 @@
 ---
 name: single-ownership
 description: >-
-  Single ownership — one source of truth for everything: every concept, value,
-  and behavior has exactly one owner and is defined once, with canonical
-  resolution, derived-not-duplicated artifacts, and contracts stated once and
-  asserted in CI. Standing posture for all development work; loaded each session.
+  Single ownership — one source of truth: every concept, value, and behavior has
+  exactly one owner and is defined once.
 metadata:
   agent-extensions.hook: session-start
 ---
@@ -19,7 +17,7 @@ is defined twice.
   re-derives, re-queries the environment, or recomputes a default that was
   already resolved upstream. Resolution lives in one place with an explicit
   precedence chain; everywhere else consumes the result.
-- **Duplication is a noxious smell — not always a crime, but never waved
+- **Duplication is a red flag — not always wrong, but never waved
   through.** Any duplicated string or repeated logic makes you stop and examine
   it. Most of the time it wants consolidating; occasionally the duplication is
   genuinely the right call — but that verdict is *earned* by the examination,

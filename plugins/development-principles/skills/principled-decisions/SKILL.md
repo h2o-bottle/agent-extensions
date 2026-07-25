@@ -1,10 +1,8 @@
 ---
 name: principled-decisions
 description: >-
-  Every decision is principled, never arbitrary: don't manufacture forks, scope a
-  principle to its subject, approve content not mechanism, treat settled decisions
-  as revisable choices, record reversible calls as rulings, and state novelty
-  precisely. Standing posture for all development work; loaded each session.
+  Every decision is principled, never arbitrary — settle what a principle already
+  decides, surface only genuine forks, and keep rulings revisable.
 metadata:
   agent-extensions.hook: session-start
 ---

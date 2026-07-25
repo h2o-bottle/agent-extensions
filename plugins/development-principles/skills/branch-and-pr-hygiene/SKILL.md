@@ -1,11 +1,8 @@
 ---
 name: branch-and-pr-hygiene
 description: >-
-  Use when committing, branching, or merging work. Keeps the main branch always
-  stable, does all work on short-lived branches (git's branches, or the
-  equivalent in your version-control tool) that merge back through a small,
-  reviewed change (git's pull request, or the equivalent), never commits directly
-  to the main branch, and keeps each merged change scoped to one concern.
+  Use when committing, branching, or merging work, or deciding how changes get
+  integrated into the main branch (git's pull request / merge, or the equivalent).
 ---
 
 # Branch & merge hygiene

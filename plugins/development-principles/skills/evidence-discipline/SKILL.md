@@ -1,11 +1,8 @@
 ---
 name: evidence-discipline
 description: >-
-  Evidence discipline: ground decisions in real authority — the design
-  philosophy, recorded decisions, and explicit choices. A throwaway prototype or
-  incidental artifact is where an idea appeared, never evidence for it; don't cite
-  scaffolding as precedent. Standing posture for all development work; loaded each
-  session.
+  Evidence discipline — ground decisions in real authority, not throwaway
+  prototypes or incidental scaffolding.
 metadata:
   agent-extensions.hook: session-start
 ---
