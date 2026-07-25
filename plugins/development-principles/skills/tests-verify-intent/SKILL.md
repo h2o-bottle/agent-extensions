@@ -27,5 +27,6 @@ description: >-
     nothing.
   - **Ask what your fixture/harness format structurally *cannot* express.** Whole
     classes of bug hide in the scenarios the test setup can't even represent.
-  - **When a runnable oracle exists, it wins.** Where the spec can be executed,
-    the running behavior outranks the written doc on any disagreement.
+  - **When something executable can settle it, that wins.** If the spec or a
+    reference implementation can actually be run, its real behavior beats the
+    written description whenever the two disagree.

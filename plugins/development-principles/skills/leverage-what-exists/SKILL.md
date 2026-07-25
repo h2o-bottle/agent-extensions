@@ -1,18 +1,24 @@
 ---
 name: leverage-what-exists
 description: >-
-  Use when about to add a dependency, hand-roll something a maintained library
-  already does, deviate from a language or ecosystem convention, or extract a
-  shared abstraction. Prefers tried-and-true libraries, house conventions, and
-  the Rule of Three.
+  Use before building anything non-trivial from scratch — to first check whether
+  a maintained library, tool, or built-in language feature already solves the
+  problem, instead of assuming you have to build it. Also when adding a
+  dependency, following or breaking an ecosystem convention, or deciding whether
+  to pull shared code out into one place.
 ---
 
 # Leverage what already exists
 
 Defer maintenance outward; don't reinvent.
 
+- **Check before you build.** Before writing anything non-trivial, look for an
+  existing solution — a maintained library, a tool, a built-in language or
+  ecosystem feature. You can't prefer a library you never checked for; the point
+  is to compare against what *actually* exists, not only what you happen to
+  already know about.
 - **Prefer tried-and-true, actively-maintained third-party libraries over
-  hand-rolling** — but avoid stale libraries near sunset.
+  building it yourself** — but avoid abandoned libraries near end-of-life.
 - **Follow the established conventions** of the language and its ecosystem, even
   the unintuitive ones. The house style is the community's style first.
 - **Rule of Three.** Don't extract a shared abstraction or library until a

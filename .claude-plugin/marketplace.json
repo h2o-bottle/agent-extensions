@@ -15,7 +15,7 @@
     {
       "name": "development-principles",
       "source": "./plugins/development-principles",
-      "description": "Rocne's development principles as 13 modular skills — event-anchored ones trigger at their moment; pervasive ones load every session via a generic hook dispatcher.",
+      "description": "Rocne's development principles as modular skills — event-anchored ones trigger at their moment; pervasive ones load every session via a generic hook dispatcher.",
       "category": "Development",
       "tags": ["development", "principles", "engineering", "conventions"]
     }

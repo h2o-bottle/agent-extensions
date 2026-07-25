@@ -1,6 +1,6 @@
 # development-principles
 
-Rocne's standing development principles, packaged as **13 modular, cross-agent
+Rocne's standing development principles, packaged as **modular, cross-agent
 skills** so each rule can be applied at the right moment.
 
 The spine, in one breath: **everything has exactly one owner and a deliberate
@@ -19,7 +19,7 @@ The 13 principles split into two groups by *how they load*:
 
 | Group | Skills |
 |---|---|
-| Event | `intentional-placement`, `unified-io`, `deep-modules`, `leverage-what-exists`, `version-control-discipline`, `ci-is-the-gate`, `tests-verify-intent` |
+| Event | `intentional-placement`, `unified-io`, `deep-modules`, `leverage-what-exists`, `branch-and-pr-hygiene`, `release-and-versioning`, `ci-is-the-gate`, `tests-verify-intent` |
 | Pervasive | `single-ownership`, `engineer-above-scale`, `scope-discipline`, `principled-decisions`, `no-silent-ambiguity`, `evidence-discipline` |
 
 ### The hook dispatcher
