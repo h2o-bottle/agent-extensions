@@ -3,8 +3,7 @@ name: unified-io
 description: >-
   Use when designing or building a program's input/output surface — CLI flags,
   stdout/stderr, logging, diagnostics, error reporting, machine-readable output,
-  quiet or color modes. Keeps one input interface, one output owner, and
-  consistent ergonomics, and surfaces all input errors at once.
+  quiet or color modes.
 ---
 
 # Unified, consistent, ergonomic I/O

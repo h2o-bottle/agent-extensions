@@ -20,7 +20,7 @@ The 13 principles split into two groups by *how they load*:
 | Group | Skills |
 |---|---|
 | Event | `intentional-placement`, `unified-io`, `deep-modules`, `leverage-what-exists`, `branch-and-pr-hygiene`, `release-and-versioning`, `ci-is-the-gate`, `tests-verify-intent` |
-| Pervasive | `single-ownership`, `engineer-above-scale`, `scope-discipline`, `principled-decisions`, `no-silent-ambiguity`, `evidence-discipline` |
+| Pervasive | `single-ownership`, `engineer-above-scale`, `scope-discipline`, `principled-decisions`, `surface-ambiguity`, `evidence-discipline` |
 
 ### The hook dispatcher
 

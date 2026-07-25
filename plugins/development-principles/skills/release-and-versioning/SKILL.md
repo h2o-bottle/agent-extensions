@@ -3,9 +3,6 @@ name: release-and-versioning
 description: >-
   Use when setting up releases, choosing a version number, writing a commit or
   merge title that release automation will read, or making a breaking change.
-  Titles follow a machine-readable format so the version and changelog can be
-  derived automatically; the version is computed, not hand-picked; and before the
-  first stable release, breaking changes land cleanly.
 ---
 
 # Release & versioning

@@ -107,8 +107,8 @@ they're genuinely core rather than incidental.
   "not now" = spun out* is the author's direction (dstow spin-out concept).
 - **principled-decisions** — `dont-manufacture-forks`, `scoped-principles`,
   `record-retractable-rulings`, `state-novelty-precisely`.
-- **no-silent-ambiguity** — sorta PHILOSOPHY §3/§7 (never decides what's true;
-  inference vs invention) + sorta `CLAUDE.md` (don't silently comply/override).
+- **surface-ambiguity** — sorta PHILOSOPHY §3/§7 (never decides what's true;
+  inference vs invention) + sorta `CLAUDE.md` (voice judgment both directions).
 - **branch-and-pr-hygiene** — `pull-requests-always` + dot-dagger
   `CONTRIBUTING.md` (stable main, branch/PR flow, scoped merges).
 - **release-and-versioning** — `pull-requests-always` (title format feeding

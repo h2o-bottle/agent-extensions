@@ -1,11 +1,8 @@
 ---
 name: scope-discipline
 description: >-
-  Scope discipline — build only what the task needs: no unrequested refactors or
-  abstractions, don't design for hypotheticals, validate at boundaries, leave
-  open questions open, lean toward door-opening reversible choices, and name
-  which of the four kinds of "not now" applies. Standing posture for all
-  development work; loaded each session.
+  Scope discipline — build only what the task needs, leave open questions open,
+  and prefer reversible, door-opening choices.
 metadata:
   agent-extensions.hook: session-start
 ---

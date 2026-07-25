@@ -1,11 +1,9 @@
 ---
 name: engineer-above-scale
 description: >-
-  Engineer above what the scale demands — deliberately: aim for the robust
-  pattern a serious org would run, take the now-cheap over-excellence trade when
-  it genuinely improves the result and serves a real use, prefer real exercisable
-  artifacts over inert stand-ins, and cut ornamentation. Standing posture for all
-  development work; loaded each session.
+  Engineer deliberately above what the scale demands — the robust pattern a
+  serious team would run, when it genuinely improves the result; cut ornamentation
+  that doesn't.
 metadata:
   agent-extensions.hook: session-start
 ---

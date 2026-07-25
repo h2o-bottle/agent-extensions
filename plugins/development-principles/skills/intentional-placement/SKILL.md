@@ -1,10 +1,8 @@
 ---
 name: intentional-placement
 description: >-
-  Use when creating a new file, module, package, or directory, deciding where a
-  piece of code belongs, or naming a file, type, function, variable, or symbol.
-  Ensures placement is a deliberate decision and names are honest and unambiguous
-  given where they live.
+  Use when creating a file, module, package, or directory, deciding where a piece
+  of code belongs, or naming a file, type, function, variable, or symbol.
 ---
 
 # Intentional placement & clear naming

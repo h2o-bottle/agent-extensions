@@ -2,9 +2,7 @@
 name: ci-is-the-gate
 description: >-
   Use when setting up or changing CI/CD, release pipelines, or build/publish
-  automation, or when migrating or deleting anything. Treats green CI on real
-  runners as the done-gate, wires pipelines early, gates edges by what they
-  actually gate, and orders migrations build then wire then verify then delete.
+  automation, or when migrating or deleting anything.
 ---
 
 # Develop with CI/CD — the pipeline is the gate
