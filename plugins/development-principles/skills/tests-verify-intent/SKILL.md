@@ -1,0 +1,31 @@
+---
+name: tests-verify-intent
+description: >-
+  Use when writing, editing, or reviewing tests, fixtures, or test harnesses.
+  Asserts from design and requirements — never the current code — evolves the
+  suite with each change, and guards against vacuous passes (skips that don't
+  run, coverage that isn't input coverage, fixtures that don't bite).
+---
+
+# Tests verify intent — never the code
+
+- **Assertions come from the design and requirements**, never contrived to pass
+  against whatever the code currently does. The code is the thing *under* test;
+  it is never the source of what the test asserts. A test written green against
+  the implementation launders bugs into contracts.
+- **The suite evolves with every change.** New behavior ships with its test in
+  the same change. The suite is never a one-shot afterthought. (Some behavior has
+  no applicable test by nature — that's acceptable; every *other* applicable kind
+  of test still applies.)
+- **Testing hazards, hard-won — a test that doesn't bite is worse than none:**
+  - **A skipping test is a vacuous pass.** A required check must actually run;
+    never soften a missing prerequisite into a skip.
+  - **Coverage of a code path is not coverage of its inputs.** The line ran; the
+    input that breaks it never did.
+  - **A fixture can be vacuous.** Prove a test bites by mutating the code and
+    watching it go red — a test that stays green against broken code asserts
+    nothing.
+  - **Ask what your fixture/harness format structurally *cannot* express.** Whole
+    classes of bug hide in the scenarios the test setup can't even represent.
+  - **When a runnable oracle exists, it wins.** Where the spec can be executed,
+    the running behavior outranks the written doc on any disagreement.
