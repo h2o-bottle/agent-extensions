@@ -109,9 +109,13 @@ they're genuinely core rather than incidental.
   `record-retractable-rulings`, `state-novelty-precisely`.
 - **no-silent-ambiguity** — sorta PHILOSOPHY §3/§7 (never decides what's true;
   inference vs invention) + sorta `CLAUDE.md` (don't silently comply/override).
-- **version-control-discipline** — `pull-requests-always` +
-  `prerelease-no-backwards-compat` + dot-dagger `CONTRIBUTING.md` + gostow
-  versioning guards.
+- **branch-and-pr-hygiene** — `pull-requests-always` + dot-dagger
+  `CONTRIBUTING.md` (stable main, branch/PR flow, scoped merges).
+- **release-and-versioning** — `pull-requests-always` (title format feeding
+  automation) + `prerelease-no-backwards-compat` + dot-dagger `CONTRIBUTING.md` +
+  gostow versioning guards. (Split out from the original combined
+  version-control-discipline: branch hygiene and release/versioning are distinct
+  concerns.)
 - **ci-is-the-gate** — `develop-with-cicd` + `deletion-is-the-last-step` +
   dot-dagger/gostow CI setup.
 - **tests-verify-intent** — `tests-verify-intent` + gostow's testing hazards.
@@ -165,9 +169,9 @@ found text:
   otherwise-complete coverage of the author's repos. Its surface looked
   project-specific; a deep read is offered but not yet done.
 - **Placement — implemented.** The principles ship as the `development-principles`
-  plugin: 13 modular cross-agent skills. Seven are event-anchored (they trigger
-  on their own descriptions); six are pervasive and load every session via a
-  generic hook dispatcher that injects a directive to load skills tagged
+  plugin: modular cross-agent skills. Most are event-anchored (they trigger on
+  their own descriptions); six are pervasive and load every session via a generic
+  hook dispatcher that injects a directive to load skills tagged
   `metadata.agent-extensions.hook: session-start`. Standalone availability (via
   `npx skills` / `~/.agents/skills`) is **deferred, not excluded**; automatic
   Codex hook wiring is tracked in issue #1.

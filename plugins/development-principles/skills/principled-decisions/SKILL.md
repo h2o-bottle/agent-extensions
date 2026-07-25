@@ -26,8 +26,9 @@ metadata:
   from an unrelated yes.
 - **Settled decisions are revisable choices, not laws.** When a new idea is
   floated, evaluate it **on its merits first**; cite prior rulings as *context
-  and switching cost*, never as the verdict. Leading with "that conflicts with
-  the design" is the gospel reflex — avoid it.
+  and switching cost*, never as the verdict. Reflexively shutting down a new idea
+  by citing a past decision — "that conflicts with the design" — as if the earlier
+  call were settled and unquestionable, is the reflex to avoid.
 - **Record a reversible call *as* a ruling, not a derivation.** When a decision
   goes the safe way *because* that way is retractable — not because the design
   requires it — say so in the record: (1) mark it decided-not-derived, (2)
