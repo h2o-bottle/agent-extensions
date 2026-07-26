@@ -18,6 +18,13 @@
       "description": "Rocne's development principles as modular skills — event-anchored ones trigger at their moment; pervasive ones load every session via a generic hook dispatcher.",
       "category": "Development",
       "tags": ["development", "principles", "engineering", "conventions"]
+    },
+    {
+      "name": "mattpocock-curated",
+      "source": "./plugins/mattpocock-curated",
+      "description": "A vendored, curated subset of Matt Pocock's engineering + productivity skills, tracked in this repo and refreshed via its update script.",
+      "category": "Engineering",
+      "tags": ["engineering", "productivity", "skills", "vendored"]
     }
   ]
 }
