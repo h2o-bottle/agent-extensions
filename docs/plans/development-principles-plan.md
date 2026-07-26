@@ -1,5 +1,46 @@
 # Plan — `development-principles` plugin
 
+> ## ✅ Built and shipped — this document is history
+>
+> **This is all built.** The plugin ships from `plugins/development-principles/`
+> and is published through this repo's marketplace. This plan is **superseded**:
+> it is kept as a record of the reasoning, not as a description of what exists.
+> Where the two disagree, **the code is right**. Verified against the built
+> plugin on 2026-07-26.
+>
+> **Shipped as designed:** one skill per principle; the event-anchored vs
+> pervasive split; a generic dispatcher (`hooks/dispatch.sh`) with no hardcoded
+> list, enumerating skills by frontmatter each run; the vendor-namespaced
+> `metadata.agent-extensions.hook: session-start` marker (open item 2, resolved
+> exactly as proposed); POSIX `sh`; `hooks.json` wiring via
+> `${CLAUDE_PLUGIN_ROOT}`; `references/provenance.md` moved into the plugin, and
+> the earlier monolithic skill retired (open item 5).
+>
+> **Where the build diverged from this text:**
+>
+> - **14 skills, not 13.** `version-control-discipline` split into
+>   `branch-and-pr-hygiene` and `release-and-versioning`, making it 8 event
+>   skills rather than 7.
+> - **`no-silent-ambiguity` shipped as `surface-ambiguity`.** The pervasive set
+>   is otherwise exactly the six listed here.
+> - **The hook script is `hooks/dispatch.sh`**, not the proposed
+>   `hooks/session-start.sh` — renamed to match what it actually is.
+> - **The draft trigger descriptions below were tightened** before shipping and
+>   are no longer the live wording. Read the skills for that.
+>
+> **Proposed but never built:** the named fallback — a mode in which the hook
+> emits the concatenated *text* of the pervasive skills if agents don't reliably
+> act on a load directive. `dispatch.sh` has no such mode. It remains the
+> fallback if the directive approach proves unreliable.
+>
+> The remaining open items are unchanged in status: standalone `npx skills`
+> availability is still deferred, and directive wording is still an open
+> experiment.
+
+The original proposal follows, unedited.
+
+---
+
 A reviewable design for turning the 13 development principles into a modular,
 cross-agent plugin. **Nothing here is built yet.** React to it; then we build.
 
