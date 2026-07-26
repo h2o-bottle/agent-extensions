@@ -1,0 +1,11 @@
+{
+  "name": "mattpocock-curated",
+  "version": "0.1.0",
+  "description": "A vendored, curated subset of Matt Pocock's engineering + productivity skills (mattpocock/skills), tracked in this repo and refreshed via scripts/update.sh.",
+  "author": {
+    "name": "Matt Pocock",
+    "url": "https://www.aihero.dev"
+  },
+  "repository": "https://github.com/rocne/agent-extensions",
+  "keywords": ["engineering", "productivity", "skills", "vendored", "matpocock"]
+}
