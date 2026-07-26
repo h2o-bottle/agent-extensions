@@ -1,0 +1,45 @@
+{
+  "name": "agent-extensions",
+  "description": "Rocne's agent extensions: plugins, skills, and MCP servers.",
+  "owner": {
+    "name": "Rocne Scribner"
+  },
+  "plugins": [
+    {
+      "name": "fable-5-prep",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/rocne/agent-extensions.git",
+        "path": "plugins/fable-5-prep",
+        "ref": "fable-5-prep/v0.1.0"
+      },
+      "description": "Prepare a Claude Code environment and adapt source material for a Claude Fable 5 engagement.",
+      "category": "Productivity",
+      "tags": ["fable-5", "prompting", "environment"]
+    },
+    {
+      "name": "development-principles",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/rocne/agent-extensions.git",
+        "path": "plugins/development-principles",
+        "ref": "development-principles/v0.1.0"
+      },
+      "description": "Rocne's development principles as modular skills — event-anchored ones trigger at their moment; pervasive ones load every session via a generic hook dispatcher.",
+      "category": "Development",
+      "tags": ["development", "principles", "engineering", "conventions"]
+    },
+    {
+      "name": "mpe",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/rocne/agent-extensions.git",
+        "path": "third-party/mattpocock-curated",
+        "ref": "mpe/v0.1.0"
+      },
+      "description": "MPE (Matt Pocock Engineering) — a vendored, curated subset of Matt Pocock's engineering + productivity skills, tracked in this repo and refreshed via its update script.",
+      "category": "Engineering",
+      "tags": ["engineering", "productivity", "skills", "vendored"]
+    }
+  ]
+}
