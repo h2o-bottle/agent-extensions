@@ -13,3 +13,6 @@ Evaluate the change against every principle, not the ones that come to mind.
 4. Findings cite principle by name, file and line, and the smallest fix. Convenience representation, duplicated ownership, and unproven claims are findings, not style nits.
 5. A principle with no verdict is a failed check. Report the count checked.
 6. Reviewer runs pcheck independently of the author. Author self-pcheck is evidence, not verification.
+
+Enumerate principles with the selector script located per the principles
+skill, relative to the plugin root. Do not maintain a list in this file.
