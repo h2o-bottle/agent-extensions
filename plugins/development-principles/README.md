@@ -9,18 +9,18 @@ exists; and prove it green in CI, not just on your machine.**
 
 ## How it works
 
-The 13 principles split into two groups by *how they load*:
+The 14 principles split into two groups by *how they load*:
 
-- **Event-anchored (7)** — each is a normal skill with a bespoke triggering
+- **Event-anchored (8)** — each is a normal skill with a bespoke triggering
   `description`; it loads when its moment arrives (writing tests, opening a PR,
   designing a module, …).
-- **Pervasive (6)** — standing posture with no natural trigger. These are tagged
+- **Pervasive (7)** — standing posture with no natural trigger. These are tagged
   in frontmatter and loaded every session by a hook.
 
 | Group | Skills |
 |---|---|
 | Event | `intentional-placement`, `unified-io`, `deep-modules`, `leverage-what-exists`, `branch-and-pr-hygiene`, `release-and-versioning`, `ci-is-the-gate`, `tests-verify-intent` |
-| Pervasive | `single-ownership`, `engineer-above-scale`, `scope-discipline`, `principled-decisions`, `surface-ambiguity`, `evidence-discipline` |
+| Pervasive | `single-ownership`, `engineer-above-scale`, `scope-discipline`, `principled-decisions`, `surface-ambiguity`, `evidence-discipline`, `pure-representation` |
 
 ### The hook dispatcher
 
@@ -57,3 +57,7 @@ Codex CLI, and other conforming tools. The hook contract (JSON on stdin,
 See [`references/provenance.md`](references/provenance.md) for where these
 principles came from, how they were collected, and what was deliberately left
 out.
+
+## Listing and checking
+
+The `principles` skill enumerates principles from the skills directory, no hardcoded list. The `pcheck` skill evaluates a change against every principle, verdict per principle cited by name. Review consumes pcheck.
