@@ -9,12 +9,12 @@ exists; and prove it green in CI, not just on your machine.**
 
 ## How it works
 
-The 14 principles split into two groups by *how they load*:
+The principles split into two groups by *how they load*:
 
-- **Event-anchored (8)** — each is a normal skill with a bespoke triggering
+- **Event-anchored** — each is a normal skill with a bespoke triggering
   `description`; it loads when its moment arrives (writing tests, opening a PR,
   designing a module, …).
-- **Pervasive (7)** — standing posture with no natural trigger. These are tagged
+- **Pervasive** — standing posture with no natural trigger. These are tagged
   in frontmatter and loaded every session by a hook.
 
 | Group | Skills |
@@ -60,4 +60,4 @@ out.
 
 ## Listing and checking
 
-The `principles` skill enumerates principles from the skills directory, no hardcoded list. The `pcheck` skill evaluates a change against every principle, verdict per principle cited by name. Review consumes pcheck.
+Skills carry `agent-extensions.tags` frontmatter (`principle`, plus `pervasive` or `event`). `scripts/principles.py [tag ...]` selects by tag, no hardcoded list, no counts to maintain. The `principles` skill runs it. The `pcheck` skill evaluates a change against every principle, verdict per principle cited by name. Review consumes pcheck.
